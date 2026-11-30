@@ -40,7 +40,6 @@ Thumbs.db
 Data/
 dataset/
 detect-roughness-steel-surface.yolov12/
-inspection.yolov12/train/
 inspection_split/
 
 # YOLO dataset index caches
